@@ -1,0 +1,13 @@
+.profile-data__card {
+  min-width: 127px;
+  width: fit-content;
+  height: 73px;
+  background-color: rgba(0, 230, 195, 0.2);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 12px;
+  gap: 5px;
+  border: 1px solid var(--accent-color);
+}

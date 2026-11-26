@@ -1,0 +1,91 @@
+.bbox-btn {
+  position: absolute;
+  bottom: 80px;
+  right: 15px;
+  z-index: 1000;
+  min-width: 100px;
+  padding: 5px 10px;
+  height: 50px;
+  background: #112727;
+  border: 1px solid #fff;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+  color: var(--color-text-secondary);
+  box-shadow: 3px 3px;
+  text-wrap-mode: nowrap;
+}
+
+.bbox-btn:last-child {
+  bottom: 150px;
+}
+
+.bbox-btn--active {
+  background: red;
+  color: var(--color-text-info);
+  border-color: var(--color-border-info);
+}
+
+.bbox-popup .leaflet-popup-content-wrapper {
+  border-radius: 8px;
+  padding: 0;
+}
+
+.bbox-popup-inner {
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  text-wrap-mode: nowrap;
+  gap: 8px;
+}
+
+.bbox-popup-inner code {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  word-break: break-all;
+}
+
+.bbox-popup-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.bbox-popup-actions button {
+  flex: 1;
+  padding: 5px 10px;
+  font-size: 13px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 0.5px solid var(--color-border-secondary);
+  background: transparent;
+}
+
+.bbox-popup-actions button:first-child {
+  background: var(--color-background-info);
+  color: var(--color-text-info);
+  border-color: var(--color-border-info);
+}
+
+.bbox-btn--set-start {
+  bottom: 50px !important;
+  width: 150px;
+}
+
+.bbox-btn-hide {
+  display: none;
+}
+
+.bbox-btn--set-finish {
+  bottom: 120px !important;
+  width: 150px;
+}
+
+.map-control-btn--active {
+  background-color: #00e6c3;
+  border: var(--accent-color);
+  color: #fff;
+  transform: scale(1.1);
+}

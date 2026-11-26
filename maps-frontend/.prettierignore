@@ -1,0 +1,9 @@
+**/node_modules/
+**/dist/
+**/.angular/
+**/coverage/
+**/package-lock.json
+helm/
+tmp/
+network-backend/data/
+network-backend/swagger-output.json

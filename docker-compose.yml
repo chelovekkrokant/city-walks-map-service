@@ -13,7 +13,7 @@ services:
       start_period: 30s
 
   backend:
-    build: ./backend
+    build: ./maps-backend
     ports:
       - "127.0.0.1:10001:11111"
     environment:
@@ -33,7 +33,7 @@ services:
       start_period: 60s
   
   frontend:
-    build: ./frontend
+    build: ./maps-frontend
     ports:
       - "127.0.0.1:5678:5678"
     depends_on:

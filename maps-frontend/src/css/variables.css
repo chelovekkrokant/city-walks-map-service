@@ -1,0 +1,17 @@
+:root {
+  --main-bg-color: #0f2323;
+
+  --dark-bg-color: #0d1117;
+
+  --main-text-color: #ffffff;
+
+  --inactive-text-color: #94a3b8;
+
+  --accent-text-color: #00e6c3;
+
+  --main-font-family: 'Inter';
+
+  --block-padding: 40px;
+
+  --accent-color: #2e6b69;
+}
